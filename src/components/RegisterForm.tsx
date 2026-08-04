@@ -203,7 +203,7 @@ export default function RegisterForm() {
               value={retypePassword}
               onChange={(e) => setRetypePassword(e.target.value)}
               placeholder="••••••••"
-              className="block w-full pl-11 pr-10 py-3 bg-gray-900/90 border-2 border-gray-600 rounded text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all font-sans text-md"
+              className={`block w-full pl-11 pr-10 py-3 bg-gray-900/90 border-2 border-gray-600 rounded text-white placeholder-gray-500 ${retypePassword == password ? "focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" : "focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500"} transition-all font-sans text-md`}
               required
             />
             <button
